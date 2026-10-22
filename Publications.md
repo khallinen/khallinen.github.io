@@ -5,7 +5,7 @@ description:
 ---
 Check Dr. Hallinen's [Google scholar](https://scholar.google.com/citations?user=QIe3z5YAAAAJ&hl=en) for the most up-to-date list.
 
-Tong, A., **Hallinen, K.M**, Bhakare, A., Bodine, S.P., Gitai, Z., Muir, T.W. [_Release of the Staphylococcus aureus autoinducing peptide is enabled by active export of the biosynthetic intermediate_](https://www.biorxiv.org/content/10.64898/2026.09.29.755489v1), bioRxiv, (2026). Submitted, PNAS.
+Tong, A., **Hallinen, K.M**, Bhakare, A., Bodine, S.P., Gitai, Z., Muir, T.W. [_Release of the Staphylococcus aureus autoinducing peptide is enabled by active export of the biosynthetic intermediate_](https://www.biorxiv.org/content/10.64898/2026.09.29.755489v1), bioRxiv, (2026). Submitted, Cell Chemical Biology.
 
 Fernandes Martins, G., Guardiola-Flores, K.A., Zaman, L., Horowitz, J.M., **Hallinen, K.M.**^, Wood, K. [_Cooperative antibiotic response in coupled biofilm and planktonic E. faecalis communities_](https://elifesciences.org/reviewed-preprints/111949v1), eLife, 15:RP111949, (2026).
 ^Corresponding Author, Reviewed Preprint
