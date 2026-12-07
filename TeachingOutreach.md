@@ -9,7 +9,7 @@ description: See below for classes and outreach activities!
 | Course | Term |
 |---|---|
 | **PHYS 410/510: Image Analysis with Applications in Physics** | Fall 2025, Fall 2026 |
-| **PHYS 352: Thermal Physics and Statistical Mechanics I** | Winter 2026 |
+| **PHYS 352: Thermal Physics and Statistical Mechanics I** | Winter 2026, Winter 2027 |
 
 _Prior Teaching_
 
