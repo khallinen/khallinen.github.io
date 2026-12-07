@@ -48,7 +48,7 @@ _Selected Past Activites_
 <div class="photo-grid">
   <div class="stack">
     <img src="assets/Images/UO_MathFestival_Example.png" alt="math festival pic">
-    <img src="assets/Images/YOUR_NEW_IMAGE.png" alt="describe the new picture">
+    <img src="assets/Images/UO_DuckTalk_Example.png" alt="Duck Talk pic">
   </div>
   <div class="tall">
     <img src="assets/Images/DuckTalk_Hallinen.png" alt="Duck talk poster">
