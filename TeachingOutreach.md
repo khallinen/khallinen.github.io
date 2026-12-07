@@ -33,9 +33,9 @@ _Selected Past Activites_
 | **University of Michigan** | Outreach Chair, Society for Women in Physics<br> Outreach Co-Chair, [SACNAS](https://www.sacnas.org/) <br> Science Olympiad Coach, Slauson Middle School (Ann Arbor, MI)|
 
 <style>
-.photo-grid { display: flex; gap: 12px; align-items: center; }
+.photo-grid { display: flex; gap: 12px; align-items: center; margin-top: 40px; }
 .photo-grid .stack { flex: 3; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.photo-grid .tall { flex: 2; min-width: 0; }
+.photo-grid .tall { flex: 2.3; min-width: 0; }
 .photo-grid img {
   display: block;
   width: 100% !important;
