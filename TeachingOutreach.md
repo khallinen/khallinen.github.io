@@ -22,7 +22,7 @@ _Prior Teaching_
 
 | Organization | Activities |
 |---|---|
-| **University of Oregon** | **2026** — Speaker, Duck Talks:Science on Tap <br> **2026** Activity Leader, Student Academy to Inspire Learning ([SAIL](https://fyp.uoregon.edu/sail))<br>**2026** — Physics Demo Volunteer, Oregon Country Fair<br>**2026** — Physics Poster Judge, UO Undergraduate Research Symposium |
+| **University of Oregon** | **2026** — Speaker, Duck Talks:Science on Tap <br> **2026** - Activity Leader, Student Academy to Inspire Learning ([SAIL](https://fyp.uoregon.edu/sail))<br>**2026** — Physics Demo Volunteer, Oregon Country Fair<br>**2026** — Physics Poster Judge, UO Undergraduate Research Symposium |
 | **American Physical Society** | **2026** — Microbial Communities Session Chair and Organizer, Global Physics Summit, Division of Biological Physics<br>**2025–Present** — Fellow, [Career Mentoring Program](https://www.aps.org/initiatives/physics-education/mentoring/career-mentoring-fellows)<br>**2024–Present** — Mentor, [National Mentoring Community](https://www.aps.org/initiatives/physics-education/national-mentoring-community) |
 
 _Selected Past Activites_
