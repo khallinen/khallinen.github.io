@@ -44,6 +44,7 @@ _Selected Past Activites_
   margin: 0;
 }
 </style>
+<br>
 
 <div class="photo-grid">
   <div class="stack">
