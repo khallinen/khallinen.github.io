@@ -34,6 +34,6 @@ _Selected Past Activites_
 
 <div class="image-row">
   <img src="assets/Images/UO_MathFestival_Example.png" alt="math festival pic">
-  <img src="assets/Images/DuckTalk_Hallinen.pdf" alt="Duck talk poster">
+  <img src="assets/Images/DuckTalk_Hallinen.png" alt="Duck talk poster">
 </div>
 
