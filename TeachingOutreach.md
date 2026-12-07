@@ -32,3 +32,8 @@ _Selected Past Activites_
 | **Princeton University** |Co-Chair, Local Organizing Committee, 2023 Conference for Undergraduate Women and Gender Minorities in Physics, (APS Affiliated Conference) <br> Zoom-a-Princeton-Physicist Volunteer, Physics Department<br> Tutor, Princeton Online Tutoring Network<br> ReMatch Research Mentor for Undergraduates, Undergraduate Research Office |
 | **University of Michigan** | Outreach Chair, Society for Women in Physics<br> Outreach Co-Chair, [SACNAS](https://www.sacnas.org/) <br> Science Olympiad Coach, Slauson Middle School (Ann Arbor, MI)|
 
+<div class="image-row">
+  <img src="assets/Images/Group_LabWebsite.png" alt="Lab Photo">
+  <img src="assets/Images/TianaPoster_LabWebsite.png" alt="Tiana Presentation">
+</div>
+
