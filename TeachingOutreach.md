@@ -32,8 +32,26 @@ _Selected Past Activites_
 | **Princeton University** |Co-Chair, Local Organizing Committee, 2023 Conference for Undergraduate Women and Gender Minorities in Physics, (APS Affiliated Conference) <br> Zoom-a-Princeton-Physicist Volunteer, Physics Department<br> Tutor, Princeton Online Tutoring Network<br> ReMatch Research Mentor for Undergraduates, Undergraduate Research Office |
 | **University of Michigan** | Outreach Chair, Society for Women in Physics<br> Outreach Co-Chair, [SACNAS](https://www.sacnas.org/) <br> Science Olympiad Coach, Slauson Middle School (Ann Arbor, MI)|
 
-<div class="image-row">
-  <img src="assets/Images/UO_MathFestival_Example.png" alt="math festival pic">
-  <img src="assets/Images/DuckTalk_Hallinen.png" alt="Duck talk poster">
+<style>
+.photo-grid { display: flex; gap: 12px; align-items: center; }
+.photo-grid .stack { flex: 3; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.photo-grid .tall { flex: 2; min-width: 0; }
+.photo-grid img {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100%;
+  margin: 0;
+}
+</style>
+
+<div class="photo-grid">
+  <div class="stack">
+    <img src="assets/Images/UO_MathFestival_Example.png" alt="math festival pic">
+    <img src="assets/Images/YOUR_NEW_IMAGE.png" alt="describe the new picture">
+  </div>
+  <div class="tall">
+    <img src="assets/Images/DuckTalk_Hallinen.png" alt="Duck talk poster">
+  </div>
 </div>
 
